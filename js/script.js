@@ -42,7 +42,7 @@ function startTypingAnimation(spanElement, typedItems) {
         initialText += typedItems[currentIndex][initialText.length];
 
         // Wrap the text and cursor in a container
-        spanElement.innerHTML = '<span class="text-7xl font-bold">' + initialText + '<span class="cursor">|</span></span>';
+        spanElement.innerHTML = '<span class="text-2xl sm:text-4xl md:text-5xl xl:text-7xl font-bold">' + initialText + '<span class="cursor">|</span></span>';
 
         // Check if the current item is fully typed
         if (initialText.length < typedItems[currentIndex].length) {
@@ -56,7 +56,7 @@ function startTypingAnimation(spanElement, typedItems) {
 
     function eraseCurrentItem() {
         // Remove the cursor
-        spanElement.innerHTML = '<span class="text-7xl font-bold">' + initialText + '</span>';
+        spanElement.innerHTML = '<span class="text-2xl sm:text-4xl md:text-5xl xl:text-7xl font-bold">' + initialText + '</span>';
 
         // Schedule typing the next item after a delay (e.g., 500 milliseconds)
         setTimeout(typeNextItem, 500);
